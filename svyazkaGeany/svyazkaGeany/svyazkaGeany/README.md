@@ -1,1 +1,4 @@
 # svyazkaGeany
+
+
+izmeneno
